@@ -1,3 +1,8 @@
+# KamiStrain-assignment_6
+# Student: Kamryn Strain
+# Assignment 6: Contact Information Formatter
+# Demonstrates mastery of string methods for data cleaning and formatting
+
 contact_count = 0
 contact = input("Enter contact information (format: name|phone|email|address): \n")
 
